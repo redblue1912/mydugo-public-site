@@ -1,13 +1,13 @@
 MyDugo public site
-Android release: 1.1.0 (build 63)
-Deployment refresh: 2026-11-30
+Android release: 1.1.0 (build 64)
+Deployment refresh: 2026-12-01
 Website update: Public User app preview
 Hero image: Real medical building photograph
 Hospital accounts: Administrator-created only
 Donor appointments: Combined blood test and donation visit
 Donor dashboard: Active emergency requests first; Critical before Urgent
 Branding: MyDugo; corrected canonical API and admin host
-Android install ID: com.example.mydugo; same release signing key; Build 62 update verified
+Android install ID: com.example.mydugo; same release signing key; Build 63 update verified
 Scheduling center: Philippine Red Cross Albay-Legazpi City Chapter only
 Scheduling times: 9:30 AM, 10:00 AM, 10:30 AM, 11:00 AM, 11:30 AM, 1:00 PM, 1:30 PM and 2:00 PM; lunch noon to 1:00 PM
 Chapter updates: All user dashboards; administrator event photo uploads; pagination
@@ -70,3 +70,5 @@ Build 60: opt-in phone inbox alerts for donor, Public, hospital and volunteer ac
 Build 62: direct hospital donor referrals, hospital collection/testing reports, chapter verification, donor cooldown and separate usable-unit fulfillment.
 
 Build 63: eligibility and cooldown restrictions for both location features, with clear profile guidance.
+
+Build 64: Find Blood Help on Public User Home with public facility map, contacts and directions.
