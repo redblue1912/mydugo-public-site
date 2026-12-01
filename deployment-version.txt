@@ -1,5 +1,5 @@
 MyDugo public site
-Android release: 1.1.0 (build 66)
+Android release: 1.1.0 (build 67)
 Deployment refresh: 2026-12-02
 Website update: Public User app preview
 Hero image: Real medical building photograph
@@ -76,3 +76,5 @@ Build 64: Find Blood Help on Public User Home with public facility map, contacts
 Build 65: Volunteer approval no longer requires MAAB verification; ID/photo, email and BVOC checks remain.
 
 Build 66: Approved Public-to-Donor accounts can switch views via the donor Profile and Public donor application.
+
+Build 67: Hospital staff can report outcomes for received, individually issued bags. Chapter staff confirm returned bags before quarantine and review.
