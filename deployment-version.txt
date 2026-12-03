@@ -1,5 +1,5 @@
 MyDugo public site
-Android release: 1.1.0 (build 69)
+Android release: 1.1.0 (build 70)
 Deployment refresh: 2026-12-03
 Website update: Public User app preview
 Hero image: Real medical building photograph
@@ -81,3 +81,4 @@ Build 67: Hospital staff can report outcomes for received, individually issued b
 
 Build 68: Urgent hospital requests show chapter acknowledgment and timed escalation. SMS is not part of this workflow. Existing donor live sharing survives temporary eligibility-check errors.
 Build 69: Chapter staff record visit hemoglobin, blood pressure, pulse, temperature and screening result; donors see the recorded visit check in Profile.
+Build 70: Chapter staff also record fresh measurements when completing a donation; the donor Profile shows the latest measured blood-test or donation visit.
