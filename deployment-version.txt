@@ -1,6 +1,6 @@
 MyDugo public site
-Android release: 1.1.0 (build 73)
-Deployment refresh: 2026-12-03
+Android release: 1.1.0 (build 74)
+Deployment refresh: 2026-12-04
 Website update: Public User app preview
 Hero image: Real medical building photograph
 Hospital accounts: Administrator-created only
@@ -85,3 +85,4 @@ Build 70: Chapter staff also record fresh measurements when completing a donatio
 Build 71: Donor sign-in and registration clearly identify the donor account and dashboard; unused donor SMS setup code removed.
 Build 72: Nearby invitations end stalled location and save loading, show progress near the button, and guide safe retries.
 Build 73: Hospitals can renew overdue unmet requests with a new form and date; chapter staff review renewals, and original history remains intact.
+Build 74: Returning to the donor app preserves live location sharing through temporary authentication stream updates.
