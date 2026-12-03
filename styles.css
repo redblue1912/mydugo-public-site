@@ -221,16 +221,18 @@ h2 { font-size: clamp(38px, 4vw, 58px); margin-bottom: 24px; }
 .value-list li { display: inline-flex; flex-direction: column; gap: 9px; color: var(--muted); font-size: 11px; font-weight: 750; }
 .value-list li::before { content: ""; width: 24px; height: 24px; border: 7px solid var(--rose); border-radius: 50%; background: var(--red); }
 .about-links { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 28px; }
-.impact { color: #fff; background: #1b252d; }
-.impact .kicker { color: #f89ba1; }
-.impact-grid { display: grid; grid-template-columns: 1fr .9fr; gap: 14%; }
-.impact-grid > div > p:not(.kicker) { color: #d6dce0; font-size: 16px; line-height: 1.8; }
+.impact { padding-block: 44px; color: var(--ink); background: #fff7f7; border-block: 1px solid #f0dedf; }
+.impact .kicker { color: var(--red-dark); margin-bottom: 11px; }
+.impact h2 { max-width: 640px; margin-bottom: 0; font-size: clamp(30px, 3vw, 42px); line-height: 1.18; }
+.impact-grid { display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: clamp(30px, 7vw, 110px); }
+.impact-grid > div > p:not(.kicker) { color: #45515b; font-size: 15px; line-height: 1.7; margin-bottom: 0; }
 .story-note { display: flex; align-items: flex-start; gap: 16px; margin-top: 29px; padding-top: 24px; border-top: 1px solid #d9dada; }
 .story-note .icon { color: var(--red); }
 .story-note strong, .story-note span { display: block; }
 .story-note strong { font-size: 15px; }
 .story-note span { color: #d6dce0; font-size: 13px; margin-top: 4px; }
-.impact .story-note { border-color: #46515a; }
+.impact .story-note { margin-top: 18px; padding-top: 16px; border-color: #e6cfd1; }
+.impact .story-note span { color: var(--muted); }
 
 /* FAQ, download and contact */
 .faq { background: #fff; }
