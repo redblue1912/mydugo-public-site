@@ -1,5 +1,5 @@
 MyDugo public site
-Android release: 1.1.0 (build 72)
+Android release: 1.1.0 (build 73)
 Deployment refresh: 2026-12-03
 Website update: Public User app preview
 Hero image: Real medical building photograph
@@ -84,3 +84,4 @@ Build 69: Chapter staff record visit hemoglobin, blood pressure, pulse, temperat
 Build 70: Chapter staff also record fresh measurements when completing a donation; the donor Profile shows the latest measured blood-test or donation visit.
 Build 71: Donor sign-in and registration clearly identify the donor account and dashboard; unused donor SMS setup code removed.
 Build 72: Nearby invitations end stalled location and save loading, show progress near the button, and guide safe retries.
+Build 73: Hospitals can renew overdue unmet requests with a new form and date; chapter staff review renewals, and original history remains intact.
