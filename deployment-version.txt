@@ -1,5 +1,5 @@
 MyDugo public site
-Android release: 1.1.0 (build 75)
+Android release: 1.1.0 (build 76)
 Deployment refresh: 2026-12-04
 Website update: Public User app preview
 Hero image: Real medical building photograph
@@ -87,3 +87,4 @@ Build 72: Nearby invitations end stalled location and save loading, show progres
 Build 73: Hospitals can renew overdue unmet requests with a new form and date; chapter staff review renewals, and original history remains intact.
 Build 74: Returning to the donor app preserves live location sharing through temporary authentication stream updates.
 Build 75: Consented donor background sharing is the Android default and continues after Back or minimizing MyDugo.
+Build 76: Background service actively requests a fresh high-accuracy location before the privacy lease expires, with GPS fallback.
