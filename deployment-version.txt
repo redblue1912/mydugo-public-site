@@ -1,5 +1,5 @@
 MyDugo public site
-Android release: 1.1.0 (build 68)
+Android release: 1.1.0 (build 69)
 Deployment refresh: 2026-12-03
 Website update: Public User app preview
 Hero image: Real medical building photograph
@@ -80,3 +80,4 @@ Build 66: Approved Public-to-Donor accounts can switch views via the donor Profi
 Build 67: Hospital staff can report outcomes for received, individually issued bags. Chapter staff confirm returned bags before quarantine and review.
 
 Build 68: Urgent hospital requests show chapter acknowledgment and timed escalation. SMS is not part of this workflow. Existing donor live sharing survives temporary eligibility-check errors.
+Build 69: Chapter staff record visit hemoglobin, blood pressure, pulse, temperature and screening result; donors see the recorded visit check in Profile.
