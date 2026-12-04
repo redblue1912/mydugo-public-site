@@ -91,3 +91,5 @@ Build 76: Background service actively requests a fresh high-accuracy location be
 Build 78: Restores a consented live-sharing session after Android kills the app on swipe, within the server lease.
 
 Build 80: Hospital Requests groups shift tasks, progress, and request actions.
+
+Build 81: Hospital requests can specify bag capacity. The summary distinguishes requested capacity from actual measured volume.
