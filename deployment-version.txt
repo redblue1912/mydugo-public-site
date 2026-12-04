@@ -89,3 +89,5 @@ Build 74: Returning to the donor app preserves live location sharing through tem
 Build 75: Consented donor background sharing is the Android default and continues after Back or minimizing MyDugo.
 Build 76: Background service actively requests a fresh high-accuracy location before the privacy lease expires, with GPS fallback.
 Build 78: Restores a consented live-sharing session after Android kills the app on swipe, within the server lease.
+
+Build 80: Hospital Requests groups shift tasks, progress, and request actions.
