@@ -95,3 +95,5 @@ Build 80: Hospital Requests groups shift tasks, progress, and request actions.
 Build 81: Hospital requests can specify bag capacity. The summary distinguishes requested capacity from actual measured volume.
 
 Build 82: Donors can open chapter blood test reports from appointment history.
+
+Build 83: Donor Profile shows visit health checks and comparisons. The app also labels visits closed without collection.
