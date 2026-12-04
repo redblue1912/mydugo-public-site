@@ -99,3 +99,5 @@ Build 82: Donors can open chapter blood test reports from appointment history.
 Build 83: Donor Profile shows visit health checks and comparisons. The app also labels visits closed without collection.
 
 Build 84: Role dashboards have clearer navigation and fewer duplicate shortcuts.
+
+Build 85: Donor Profile is in the bottom navigation and the Quick actions menu was removed.
