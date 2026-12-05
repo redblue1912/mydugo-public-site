@@ -105,3 +105,5 @@ Build 85: Donor Profile is in the bottom navigation and the Quick actions menu w
 Build 86: Donors can choose municipalities for eligible blood request matching from Profile.
 
 Build 87: Hospital donor response totals and direct request compatibility messages.
+
+Build 88: Optional total requested volume for whole-blood requests.
