@@ -114,3 +114,5 @@ Build 90: Optional donor authenticator sign-in.
 
 Build 91: Optional Public and Volunteer authenticator sign-in.
 Build 92: Clarifies cancelled hospital requests in donor referrals.
+
+Build 93: Locks donor service-area edits during donation cooldown.
