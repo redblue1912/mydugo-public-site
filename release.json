@@ -1,8 +1,8 @@
 {
   "version": "1.1.0",
-  "build": 91,
+  "build": 92,
   "released_on": "2026-12-05",
-  "apk_url": "https://github.com/redblue1912/mydugo-public-site/releases/download/v1.1.0-build91/MyDugo-1.1.0-build91-release.apk",
-  "bytes": 66299251,
-  "sha256": "cfe4f03edd3fe7cba00a505d8da90d25f62c5b2b487ede6c2d60af317317a681"
+  "apk_url": "https://github.com/redblue1912/mydugo-public-site/releases/download/v1.1.0-build92/MyDugo-1.1.0-build92-release.apk",
+  "bytes": 66282867,
+  "sha256": "871c22769fe4a65cdc674fb7c13c363eed6e80959aace82d63910427be579ec2"
 }

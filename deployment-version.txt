@@ -113,3 +113,4 @@ Build 89: Optional Hospital authenticator sign-in.
 Build 90: Optional donor authenticator sign-in.
 
 Build 91: Optional Public and Volunteer authenticator sign-in.
+Build 92: Clarifies cancelled hospital requests in donor referrals.
