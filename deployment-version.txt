@@ -1,6 +1,6 @@
 MyDugo public site
-Android release: 1.1.0 (build 91)
-Deployment refresh: 2026-12-04
+Android release: 1.1.0 (build 94)
+Deployment refresh: 2026-12-06
 Website update: Public User app preview
 Hero image: Real medical building photograph
 Hospital accounts: Administrator-created only
@@ -116,3 +116,4 @@ Build 91: Optional Public and Volunteer authenticator sign-in.
 Build 92: Clarifies cancelled hospital requests in donor referrals.
 
 Build 93: Locks donor service-area edits during donation cooldown.
+Hospital requests: per-request donor response totals refresh.

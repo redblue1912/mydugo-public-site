@@ -20,7 +20,7 @@ Open `http://127.0.0.1:8080/`.
 3. For each Android update, run `flutter pub get` in a fresh worktree so Android's plugin registrant is generated, then build with the same private release signing key. Smoke-test that the installed APK reaches the first app screen beyond the native splash. Verify its version, size, signature, and SHA-256 checksum; publish it as a GitHub Release asset; download it again to verify its hash. Only then update the hero and download section. Never copy the keystore or `key.properties` into this public repository.
 4. Recheck the chapter’s address and phone number against the [official Philippine Red Cross blood-service listing](https://redcross.org.ph/give-blood/) before sharing widely.
 
-The current public Android preview is [version 1.1.0 (build 93)](https://github.com/redblue1912/mydugo-public-site/releases/tag/v1.1.0-build93), published December 6, 2026. Its APK is 66,282,867 bytes, with SHA-256 `104ea7bd0554e19c20d51719595e267e6e79839254bd612ca9f3b7ccb19703cc`. Donors in donation cooldown cannot edit their matching towns in ?Where I can help.? This preview is distributed outside Google Play.
+The current public Android preview is [version 1.1.0 (build 94)](https://github.com/redblue1912/mydugo-public-site/releases/tag/v1.1.0-build94), published December 6, 2026. Its APK is 66,282,867 bytes, with SHA-256 `d54c786b58b5500ad61b8de9ccf369bc224510813c9199746245d0f7bb3a6dad`. Donors in donation cooldown cannot edit their matching towns in ?Where I can help.? This preview is distributed outside Google Play.
 
 Build 9 is the full MyDugo app. In **Find Blood Help**, donors, hospitals and volunteers can open **Albay–Legazpi chapter contact** for the real published PRC address and number. Dialer, address map search and source-page links are included; call to confirm current services, hours and the entrance. The chapter contact remains accessible if the live directory is unavailable or empty. It is not a standalone locator or a fictional-facility demo, and no draft facility was marked verified or published.
 
@@ -67,3 +67,6 @@ Pexels marks these photos free to use under its [photo license](https://www.pexe
 Run `python -m unittest scripts.test_public_site -v` from the repository root for the page's navigation, image provenance, and release-state contracts. Run `node --check public-site/site.js` for script syntax, then check layout, keyboard interactions, and console output in a browser at desktop and phone widths.
 
 Build 10 adds saved System/Light/Dark appearance, readable role screens, and private Help & Support conversations with chapter staff. The support database and admin/API have been deployed. Authenticated multi-role acceptance and real device email/push delivery remain separate checks.
+
+
+Build 94 adds a per-request refresh for hospital donor response totals. It reuses the existing hospital-scoped count service; donor response identities remain private.
