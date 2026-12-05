@@ -1,5 +1,5 @@
 MyDugo public site
-Android release: 1.1.0 (build 89)
+Android release: 1.1.0 (build 90)
 Deployment refresh: 2026-12-04
 Website update: Public User app preview
 Hero image: Real medical building photograph
@@ -109,3 +109,5 @@ Build 87: Hospital donor response totals and direct request compatibility messag
 Build 88: Optional total requested volume for whole-blood requests.
 
 Build 89: Optional Hospital authenticator sign-in.
+
+Build 90: Optional donor authenticator sign-in.
