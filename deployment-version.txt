@@ -1,5 +1,5 @@
 MyDugo public site
-Android release: 1.1.0 (build 95)
+Android release: 1.1.0 (build 96)
 Deployment refresh: 2026-12-11
 Website update: Public User app preview
 Hero image: Real medical building photograph
@@ -119,3 +119,4 @@ Build 93: Locks donor service-area edits during donation cooldown.
 Hospital requests: per-request donor response totals refresh.
 
 Build 95: Staff-confirmed donor visit tracker and 350 mL / 450 mL hospital inventory sections.
+Build 96: Donors can track pending and ongoing blood tests after their appointment times.
